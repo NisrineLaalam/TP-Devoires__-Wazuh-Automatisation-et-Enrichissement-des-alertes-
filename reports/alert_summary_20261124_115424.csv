@@ -1,0 +1,2 @@
+src_ip,period,count,max_severity,hosts,rules
+192.168.32.1,2026-11-24T10:00:00+00:00,72,10,wazuh-server,5503;5710;5712
