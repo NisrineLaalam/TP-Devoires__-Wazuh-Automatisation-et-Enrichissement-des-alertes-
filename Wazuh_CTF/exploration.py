@@ -1,5 +1,5 @@
 import json, collections
-F = "wazuh_alerts_advanced_ctf.json"
+F ="wazuh_alerts_advanced_ctf.json"
 alerts = [json.loads(l) for l in open(F, encoding="utf-8")]
 print(len(alerts), "alertes")
 print("Niveaux:", sorted(collections.Counter(a["rule"]["level"] for a in alerts).items()))

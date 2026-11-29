@@ -1,1 +1,1 @@
-    print(v, k)
+print(v, k)
